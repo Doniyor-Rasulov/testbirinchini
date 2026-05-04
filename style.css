@@ -1,0 +1,561 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    flex-wrap: wrap;
+    font-family: "Roboto", sans-serif;
+    font-weight: 200;
+}
+
+body {
+    background-color: whitesmoke;
+}
+
+.box {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.navigation {
+    font-family: Bold, 'Lucida Sans Regular', 'Lucida Sans Unicode', Light;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    color: white;
+    padding-left: 65px;
+    background-color: rgba(0, 0, 0, .5);
+    backdrop-filter: blur(20px);
+    ;
+    width: 100%;
+    height: 150px;
+    flex-direction: row;
+}
+
+.img img {
+    position: relative;
+    width: 1400px;
+    height: 600px;
+}
+
+.img {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, .5);
+    backdrop-filter: blur(20px);
+    ;
+    width: 100%;
+    height: 100%;
+    padding-bottom: 50px;
+}
+
+.title2 {
+    position: absolute;
+    color: white;
+    padding-right: 1050px;
+    padding-top: 450px;
+    font-size: 50px;
+}
+
+.title1 {
+    position: absolute;
+    color: white;
+    padding-right: 300px;
+    padding-top: 459px;
+}
+
+.imgbutton {
+    position: absolute;
+    color: white;
+    padding: 11px;
+    padding-left: 15px;
+    padding-right: 15px;
+    background-color: rgb(65, 84, 85);
+    border: 2px solid rgb(65, 84, 85);
+    margin-left: 1190px;
+    margin-top: 460px;
+    line-height: 16px;
+    letter-spacing: 1.6px;
+    z-index: 1;
+}
+
+.imgbutton1 {
+    position: absolute;
+    color: white;
+    padding: 11px;
+    padding-left: 15px;
+    padding-right: 15px;
+    background-color: rgb(65, 84, 85);
+    border: 2px solid rgb(65, 84, 85);
+    line-height: 16px;
+    letter-spacing: 1.6px;
+    z-index: 2;
+}
+
+.imgbutton2 {
+    position: absolute;
+    color: white;
+    padding: 11px;
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-top: 40px;
+    background-color: rgb(65, 84, 85);
+    border: 2px solid rgb(65, 84, 85);
+    line-height: 16px;
+    letter-spacing: 1.6px;
+    z-index: 2;
+}
+
+
+.probel {
+    color: rgb(65, 84, 85);
+}
+
+.sss {
+    z-index: -100;
+    position: absolute;
+    height: 800px;
+    width: 1400px;
+}
+
+.logo {
+    position: absolute;
+    margin-left: 710px;
+    margin-top: 50px;
+}
+
+.logo img {
+    width: 100px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.title {
+    border: 2px solid white;
+    color: white;
+    padding: 12px;
+    padding-left: 24px;
+    padding-right: 24px;
+
+}
+
+.rightnav {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    color: white;
+    font-family: Bold, 'Lucida Sans Regular', 'Lucida Sans Unicode', Light;
+    margin-left: 950px;
+    margin-top: 50px;
+    gap: 50px;
+}
+
+
+.text h1 {
+    padding-top: 160px;
+    margin-left: 650px;
+}
+
+.text p {
+    padding-left: 220px;
+    text-align: center;
+
+
+}
+
+.p1 {
+    width: 100%;
+    display: flex;
+}
+
+.p2 {
+    padding-bottom: 60px;
+}
+
+.textbutton {
+    position: relative;
+}
+
+.ABOUT i {
+    border: 2px solid white;
+    border-radius: 50%;
+    height: 20px;
+    width: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+button.ABOUT.BENTLEY {
+    position: absolute;
+    color: white;
+    background-color: #394d45;
+    border: 2px solid #394d45;
+    margin-left: 40%;
+    padding: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+i.fa-solid.fa-exclamation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+p.dd {
+    width: 130px;
+    padding: 0px 0px 0px 0px;
+}
+
+.ban2 {
+    border: 0.9px solid black;
+    position: absolute;
+    width: 290px;
+    height: 39.2px;
+    margin-left: 59%;
+    padding: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.colection {
+    position: relative;
+    display: flex;
+    margin-top: 180px;
+    gap: 40px;
+    margin-left: 100px;
+}
+
+.colection img {
+    position: relative;
+    width: 300px;
+    height: 400px;
+}
+
+h2.Models {
+    position: absolute;
+    padding-top: 300px;
+    padding-left: 40px;
+    color: #fff;
+}
+
+.Model {
+    position: absolute;
+    padding-left: 380px;
+    padding-top: 300px;
+    color: #fff;
+    z-index: 1;
+}
+
+.Accessories {
+    position: absolute;
+    color: #fff;
+    padding-top: 280px;
+    padding-left: 730px;
+}
+
+.Factory {
+    position: absolute;
+    color: #fff;
+    padding-top: 317px;
+    padding-left: 1060px;
+
+}
+
+.b1 {
+    position: absolute;
+    display: flex;
+    color: #fff;
+    padding-left: 40px;
+    padding-top: 340px;
+    font-size: 16px;
+    font-weight: 300;
+    letter-spacing: .16px;
+    line-height: 24px;
+}
+
+.b2 {
+    position: absolute;
+    display: flex;
+    color: #fff;
+    padding-left: 380px;
+    padding-top: 340px;
+    z-index: 1;
+    font-size: 16px;
+    font-weight: 300;
+    letter-spacing: .16px;
+    line-height: 24px;
+}
+
+.b3 {
+    position: absolute;
+    display: flex;
+    color: #fff;
+    padding-top: 320px;
+    padding-left: 730px;
+    z-index: 1;
+    font-size: 16px;
+    font-weight: 300;
+    letter-spacing: .16px;
+    line-height: 24px;
+}
+
+.b4 {
+    position: absolute;
+    display: flex;
+    color: #fff;
+    padding-left: 1060px;
+    padding-top: 357px;
+    z-index: 1;
+    font-size: 16px;
+    font-weight: 300;
+    letter-spacing: .16px;
+    line-height: 24px;
+}
+
+
+
+.bigcards {
+    margin-top: 100px;
+    position: relative;
+}
+
+.bigcards img {
+    position: relative;
+    display: flex;
+    width: 94%;
+    margin-left: 3%;
+    margin-top: 58px;
+}
+
+.pbig {
+    position: absolute;
+    padding: 48px;
+    padding-left: 32px;
+    backdrop-filter: blur(40px);
+    width: 450px;
+    height: 340px;
+    margin-left: 12%;
+    z-index: 2;
+    margin-top: 217px;
+    color: #fff;
+
+}
+
+.pbig10 {
+    position: absolute;
+    padding: 24px;
+    padding-left: 34px;
+    backdrop-filter: blur(40px);
+    background-color: rgba(255, 255, 255, 0.199);
+    width: 250px;
+    height: 240px;
+    margin-left: 417px;
+    z-index: 2;
+    margin-top: 180px;
+    color: #fff;
+
+}
+
+.pbig1 {
+    position: absolute;
+    padding: 48px;
+    backdrop-filter: blur(40px);
+    width: 645px;
+    height: 300px;
+    margin-left: 29%;
+    z-index: 2;
+    margin-top: 217px;
+    color: #fff;
+    text-align: center;
+
+}
+
+.pbig11 {
+    position: absolute;
+    background-color: rgba(155, 155, 155, 0.345);
+    backdrop-filter: blur(40px);
+    width: 250px;
+    height: 240px;
+    margin-left: 635px;
+    z-index: 1;
+    margin-top: 180px;
+
+}
+
+.ban3 {
+    background-color: rgb(65, 84, 85);
+    border: 2px solid rgb(65, 84, 85);
+    color: #fff;
+    position: absolute;
+    margin-left: 127px;
+    width: 290px;
+    height: 39.2px;
+    padding: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+}
+
+.titlee3 {
+    font-size: 40px;
+}
+
+.pbig2 {
+    position: absolute;
+    padding: 48px;
+    padding-left: 32px;
+    backdrop-filter: blur(40px);
+    width: 450px;
+    height: 320px;
+    margin-left: 60%;
+    z-index: 2;
+    margin-top: 217px;
+    color: #fff;
+}
+
+.pbig12 {
+    position: absolute;
+    background-color: rgba(155, 155, 155, 0.345);
+    backdrop-filter: blur(40px);
+    width: 250px;
+    height: 240px;
+    margin-left: 870px;
+    z-index: 1;
+    margin-top: 187px;
+}
+
+.studio {
+    margin-left: 180px;
+    margin-top: 230px;
+    width: 100%;
+    display: flex;
+    gap: 180px;
+}
+
+.studioimg {
+    position: absolute;
+    width: 426.81px;
+    height: 500px;
+    margin-top: 80px;
+}
+
+.studioimg1 {
+    position: absolute;
+    width: 426.81px;
+    height: 569.08px;
+    margin-left: 30px;
+}
+
+div.textpromax {
+    margin-left: 450px;
+    margin-top: 100px;
+}
+
+.textpromax h3 {
+    font-size: 37px;
+}
+
+.imgbutton3 {
+    width: 240px;
+    padding: 11px 15px;
+    background-color: #fff;
+    border: 1px solid black;
+    margin-left: 170px;
+    margin-top: 40px;
+}
+
+.probel1 {
+    color: #fff;
+
+}
+
+.bantlymenu_text {
+    text-decoration: none;
+    color: black;
+}
+
+.menu1 {
+    display: flex;
+    align-items: center;
+    margin-left: 280px;
+    gap: 100px;
+    margin-top: 480px;
+    padding-bottom: 80px;
+}
+
+.bantlylogo {
+    width: 100px;
+}
+
+.logos {
+    margin-left: 580px;
+    padding-bottom: 20px;
+}
+
+.line {
+    color: black;
+    margin-left: 60px;
+    font-size: 10px;
+    padding-bottom: 30px;
+}
+
+.select {
+    margin-left: 200px;
+    margin-bottom: 50px;
+}
+
+.cardsselect p {
+    padding-bottom: 20px;
+    font-size: 10px;
+    gap: 100px;
+
+}
+
+.select1 {
+    margin-left: 100px;
+    margin-bottom: 50px;
+}
+
+.textboul {
+    display: flex;
+    margin-left: 180px;
+    padding-bottom: 30px;
+    gap: 70px;
+    font-size: 10px;
+}
+
+.firma {
+    margin-left: 60px;
+    font-size: 14px;
+}
+
+.selecttho {
+    display: flex;
+    padding-bottom: 40px;
+
+}
+
+.thotextdiv {
+    display: flex;
+    margin-left: 100px;
+    gap: 30px;
+    font-size: 12px;
+    align-items: center;
+}
+
+.ptho {
+    font-size: 12px;
+    margin-left: 480px;
+    padding-bottom: 50px;
+}
